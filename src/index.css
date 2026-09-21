@@ -394,3 +394,8 @@ footer a:hover { color: var(--violet); }
   min-height: calc(100svh - 5.5rem);
   box-sizing: border-box;
 }
+
+.hero-isolate-fill {
+  min-height: 100svh;
+  box-sizing: border-box;
+}

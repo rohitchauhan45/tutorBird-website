@@ -1,10 +1,64 @@
+import { useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import { HeroVisual } from '../components/Visuals.jsx'
 
+const FILL_CLASS = 'hero-isolate-fill'
+const AWAY_PX = 80
+
 export default function Hero() {
+  const sectionRef = useRef(null)
+
+  useEffect(() => {
+    const el = sectionRef.current
+    if (!el) return
+
+    let filled = true
+    let away = false
+    el.classList.add(FILL_CLASS)
+
+    const release = () => {
+      if (!filled) return
+      el.classList.remove(FILL_CLASS)
+      filled = false
+    }
+
+    const onWheel = (event) => {
+      if (event.deltaY > 0) release()
+    }
+
+    const onKey = (event) => {
+      if (['ArrowDown', 'PageDown', ' ', 'End'].includes(event.key)) release()
+    }
+
+    const onScroll = () => {
+      if (window.scrollY > AWAY_PX) away = true
+      if (away && window.scrollY <= 2) {
+        el.classList.add(FILL_CLASS)
+        filled = true
+        away = false
+      }
+    }
+
+    window.addEventListener('wheel', onWheel, { passive: true })
+    window.addEventListener('touchmove', release, { passive: true })
+    window.addEventListener('keydown', onKey)
+    window.addEventListener('scroll', onScroll, { passive: true })
+
+    return () => {
+      window.removeEventListener('wheel', onWheel)
+      window.removeEventListener('touchmove', release)
+      window.removeEventListener('keydown', onKey)
+      window.removeEventListener('scroll', onScroll)
+      el.classList.remove(FILL_CLASS)
+    }
+  }, [])
+
   return (
-    <section className="relative overflow-hidden bg-transparent pt-[4.75rem] md:pt-[8rem] pb-8 md:pb-12 px-6 md:px-10">
+    <section
+      ref={sectionRef}
+      className="relative overflow-hidden bg-transparent pt-[4.75rem] md:pt-[8rem] pb-8 md:pb-12 px-6 md:px-10"
+    >
       <div className="pointer-events-none absolute left-4 md:left-8 top-24 w-28 h-28 md:w-40 md:h-40 rounded-full bg-coral/[0.16]" aria-hidden="true" />
       <div className="pointer-events-none absolute right-6 md:right-10 top-20 w-36 h-36 md:w-48 md:h-48 rounded-full bg-sheen/[0.16]" aria-hidden="true" />
       <div className="pointer-events-none absolute right-16 md:right-28 bottom-8 w-24 h-24 md:w-36 md:h-36 rounded-full bg-violet/[0.14]" aria-hidden="true" />
