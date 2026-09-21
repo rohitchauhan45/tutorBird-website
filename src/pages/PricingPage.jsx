@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { PageHeroBlob } from '../components/OrganicShapes.jsx'
 
 function Amount({ monthly, yearly }) {
   return (
@@ -32,10 +31,16 @@ export default function PricingPage() {
   const [billing, setBilling] = useState('monthly')
 
   return (
-    <main className={`min-h-screen ${billing === 'yearly' ? 'billing-yearly' : ''}`}>
-      <header className="page-hero text-center relative overflow-hidden bg-paper">
-        <PageHeroBlob />
-        <div className="relative">
+    <main className={`relative overflow-hidden min-h-screen bg-paper ${billing === 'yearly' ? 'billing-yearly' : ''}`}>
+      <div className="pointer-events-none absolute left-4 md:left-8 top-24 w-52 h-52 md:w-72 md:h-72 rounded-full bg-sheen/[0.16]" aria-hidden="true" />
+      <div className="pointer-events-none absolute right-4 md:right-10 top-40 w-44 h-44 md:w-64 md:h-64 rounded-full bg-violet/[0.14]" aria-hidden="true" />
+      <div className="pointer-events-none absolute right-6 md:right-16 top-[52%] w-40 h-40 md:w-56 md:h-56 rounded-full bg-coral/[0.16]" aria-hidden="true" />
+      <div className="pointer-events-none absolute left-6 md:left-12 bottom-24 w-48 h-48 md:w-64 md:h-64 rounded-full bg-sheen/[0.14]" aria-hidden="true" />
+      <div className="blob blob-violet w-52 h-52 left-1/3 bottom-8 !opacity-20" />
+      <div className="blob blob-coral w-36 h-36 right-1/4 top-[70%] !opacity-20" />
+
+      <header className="page-hero text-center relative">
+        <div className="relative z-10">
         <p className="eyebrow mb-4">Pricing</p>
         <h1 className="text-4xl md:text-6xl mb-5">Plans for families and tutors.</h1>
         <p className="text-xl text-raven/55 max-w-xl mx-auto mb-8">
@@ -44,7 +49,7 @@ export default function PricingPage() {
         </div>
       </header>
 
-      <section className="pb-16 px-6 md:px-10">
+      <section className="relative z-10 pb-16 px-6 md:px-10">
         <div className="max-w-7xl mx-auto">
           <h2 id="parent-plans" className="text-2xl md:text-3xl mb-5 scroll-mt-28">For parents & students</h2>
           <BillingToggle billing={billing} setBilling={setBilling} />

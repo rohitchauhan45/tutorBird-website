@@ -41,9 +41,7 @@ export default function Discover({ preview = false, showHeader = true }) {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {list.map((tutor) => (
-            <div className="reveal" key={tutor.name}>
-              <TutorCard tutor={tutor} />
-            </div>
+            <TutorCard key={tutor.name} tutor={tutor} />
           ))}
         </div>
       </div>

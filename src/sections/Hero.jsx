@@ -5,6 +5,9 @@ import { HeroVisual } from '../components/Visuals.jsx'
 export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-transparent pt-[4.75rem] md:pt-[8rem] pb-8 md:pb-12 px-6 md:px-10">
+      <div className="pointer-events-none absolute left-4 md:left-8 top-24 w-28 h-28 md:w-40 md:h-40 rounded-full bg-coral/[0.16]" aria-hidden="true" />
+      <div className="pointer-events-none absolute right-6 md:right-10 top-20 w-36 h-36 md:w-48 md:h-48 rounded-full bg-sheen/[0.16]" aria-hidden="true" />
+      <div className="pointer-events-none absolute right-16 md:right-28 bottom-8 w-24 h-24 md:w-36 md:h-36 rounded-full bg-violet/[0.14]" aria-hidden="true" />
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-8 items-start relative z-10">
         <div className="reveal">
           <p className="eyebrow mb-5">Find a tutor. Or become one.</p>

@@ -89,7 +89,7 @@ const FLOW = [
 export default function BecomeTutorPage() {
   return (
     <main>
-      <header className="page-hero overflow-hidden relative bg-paper">
+      <header className="overflow-hidden relative bg-paper px-6 md:px-10 pt-20 md:pt-[5.5rem] pb-10 md:pb-14">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative">
           <div>
             <p className="eyebrow mb-4">Become a tutor</p>
