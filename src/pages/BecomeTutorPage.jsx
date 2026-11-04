@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Users, MapPin, Calendar, CreditCard, Video, Sparkles, Eye, UserPlus, ShieldCheck, BadgeCheck, Search, CalendarCheck } from 'lucide-react'
+import { Users, MapPin, Calendar, CreditCard, Video, Sparkles, UserPlus, ShieldCheck, BadgeCheck, Search, CalendarCheck } from 'lucide-react'
 import { ClassroomVisual, WhiteboardVisual, LiveLessonPreview, CalendarVisual, PaymentsVisual, ProfileVisual } from '../components/Visuals.jsx'
 import FaceIcon from '../components/FaceIcon.jsx'
 
@@ -19,7 +19,7 @@ const NEARBY = [
 const PREMIUM = [
   { title: 'Auto-invoicing', copy: 'Send parents a bill from a template, automatically after each lesson.', icon: CreditCard, tone: 'bg-[#F8E4E1] text-coral', visual: 'invoice' },
   { title: 'RavenAI', copy: 'Unlimited virtual classroom assistant. Help while you teach, right beside the whiteboard.', icon: Sparkles, tone: 'bg-[#EDE6FB] text-violet', visual: 'ai' },
-  { title: 'Enhanced visibility', copy: 'Your profile can get more views when families search for a tutor.', icon: Eye, tone: 'bg-sky text-iridescence', visual: 'visibility' },
+  { title: 'Everything in Basic', copy: 'Listed and discovered, bookings, in-app calendar, and a tutor profile. Keep 100% of your lesson rate.', icon: BadgeCheck, tone: 'bg-sky text-iridescence', visual: 'basic' },
 ]
 
 function PremiumVisual({ kind }) {
@@ -40,9 +40,12 @@ function PremiumVisual({ kind }) {
     )
   }
   return (
-    <div className="mt-5 flex items-end gap-1 h-10">
-      {[35, 62, 48, 80, 55].map((h, i) => (
-        <span key={i} className="flex-1 rounded-sm bg-iridescence/70" style={{ height: `${h}%` }} />
+    <div className="mt-5 rounded-xl bg-paper p-2.5 space-y-1.5">
+      {['Listed', 'Bookings', 'Calendar', 'Keep 100%'].map((item) => (
+        <div key={item} className="flex items-center justify-between text-[10px]">
+          <span className="font-bold text-raven/50">{item}</span>
+          <span className="font-extrabold text-iridescence">Included</span>
+        </div>
       ))}
     </div>
   )
@@ -156,7 +159,7 @@ export default function BecomeTutorPage() {
         <div className="max-w-2xl mx-auto relative z-10">
           <p className="logo-mark text-4xl mb-6 text-white">Raven<span>.</span></p>
           <h2 className="text-3xl md:text-5xl mb-4 text-white">Ready to get started?</h2>
-          <p className="text-xl text-white/55 mb-8">30-day free trial. No classroom commitment until you upgrade.</p>
+          <p className="text-xl text-white/55 mb-8">30-day free trial with everything unlocked. Keep what you love.</p>
           <Link to="/signup?role=tutor" className="btn btn-teal">Join now</Link>
         </div>
       </section>
@@ -165,7 +168,7 @@ export default function BecomeTutorPage() {
         <div className="max-w-7xl mx-auto">
           <p className="eyebrow mb-3">Premium</p>
           <h2 className="text-3xl md:text-5xl mb-4">Unlock the classroom.</h2>
-          <p className="text-lg text-raven/55 max-w-2xl mb-10">Your own lesson space, plus invoicing, RavenAI in the classroom, and a profile families are more likely to see.</p>
+          <p className="text-lg text-raven/55 max-w-2xl mb-10">Your own lesson space, plus invoicing, RavenAI in the classroom.</p>
           <div className="card p-6 md:p-8 mb-5 grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-8 items-center">
             <div>
               <div className="icon-orb bg-violet/15 text-violet mb-5">
@@ -254,7 +257,7 @@ export default function BecomeTutorPage() {
           <div className="relative z-10">
             <p className="logo-mark text-3xl mb-5 text-white">Raven<span>.</span></p>
             <h2 className="text-3xl md:text-4xl mb-4 text-white">Join Raven as a tutor.</h2>
-            <p className="text-white/55 mb-8">Start with a 30-day free trial, then pick Basic or Premium.</p>
+            <p className="text-white/55 mb-8">Start with a 30-day free trial, everything unlocked, then pick Basic or Premium.</p>
             <div className="flex flex-wrap justify-center gap-3">
               <Link to="/signup?role=tutor" className="btn btn-teal">Join now</Link>
               <Link to="/pricing#tutor-plans" className="btn btn-white">View tutor pricing</Link>

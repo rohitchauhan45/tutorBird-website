@@ -60,9 +60,9 @@ export default function PricingPage() {
               <Amount monthly="$0" yearly="$0" />
               <p className="text-raven/50 mb-8">Browse, message, and book tutors.</p>
               <ul className="space-y-3 mb-10 flex-1">
-                <li className="check-row">Browse tutors</li>
-                <li className="check-row">Message tutors</li>
-                <li className="check-row">Book sessions</li>
+                <li className="check-row">Browse and search tutors</li>
+                <li className="check-row">Message them</li>
+                <li className="check-row">Book and pay for sessions.</li>
               </ul>
               <Link to="/signup" className="btn btn-outline w-full">Sign up</Link>
             </div>
@@ -78,9 +78,9 @@ export default function PricingPage() {
                   <span className="price-amount" data-period="yearly">/yr</span>
                 </span>
               </div>
-              <p className="text-white/55 mb-8">Everything in Free, plus study tools.</p>
+              <p className="text-white/55 mb-8">Everything in Free, plus :</p>
               <ul className="space-y-3 mb-10 flex-1">
-                <li className="check-row">RavenAI: practice questions + flashcards/memory tools</li>
+                <li className="check-row">RavenAI (practice + flashcards)</li>
                 <li className="check-row">Session recordings</li>
                 <li className="check-row">Weekly progress reports</li>
               </ul>
@@ -97,7 +97,7 @@ export default function PricingPage() {
             <div className="max-w-xl relative z-10">
               <p className="text-sm font-bold text-sky mb-2">Tutors only</p>
               <h3 className="text-2xl mb-2 text-white">30-day free trial</h3>
-              <p className="text-white/55">Get listed, take bookings, and use the in built calendar before you pick a paid tutor plan.</p>
+              <p className="text-white/55">Get the full Premium experience free for 30 days — classroom, RavenAI and auto-invoicing all unlocked. Then choose Basic or Premium.</p>
             </div>
             <Link to="/signup?role=tutor" className="btn btn-teal shrink-0 relative z-10">Start your tutor trial</Link>
           </div>
@@ -109,10 +109,11 @@ export default function PricingPage() {
               <Amount monthly="$14.95" yearly="$149.95" />
               <p className="text-raven/50 mb-8">Stay listed and keep taking bookings.</p>
               <ul className="space-y-3 mb-10 flex-1">
-                <li className="check-row">Get listed on Raven</li>
-                <li className="check-row">Take bookings</li>
-                <li className="check-row">Tutor profile</li>
-                <li className="check-row">In built calendar</li>
+                <li className="check-row">Listed and discovered</li>
+                <li className="check-row">Bookings</li>
+                <li className="check-row">In-app calendar</li>
+                <li className="check-row">Profile</li>
+                <li className="check-row">Keep 100% of your lesson rate.</li>
               </ul>
               <Link to="/signup?role=tutor" className="btn btn-outline w-full">Start your tutor trial</Link>
             </div>
@@ -120,12 +121,11 @@ export default function PricingPage() {
               <p className="text-sm font-bold text-iridescence mb-2">After your tutor trial</p>
               <h3 className="text-2xl mb-3">Premium</h3>
               <Amount monthly="$29.95" yearly="$299.95" />
-              <p className="text-raven/50 mb-8">Your own classroom, plus tools to teach and get found.</p>
+              <p className="text-raven/50 mb-8">Everything in Basic, plus :</p>
               <ul className="space-y-3 mb-10 flex-1">
-                <li className="check-row">Online classroom & whiteboard</li>
-                <li className="check-row">RavenAI: unlimited virtual classroom assistant</li>
+                <li className="check-row">Online classroom + whiteboard</li>
+                <li className="check-row">RavenAI</li>
                 <li className="check-row">Auto-invoicing</li>
-                <li className="check-row">Enhanced profile visibility</li>
               </ul>
               <Link to="/signup?role=tutor" className="btn btn-outline w-full">Start your tutor trial</Link>
             </div>
