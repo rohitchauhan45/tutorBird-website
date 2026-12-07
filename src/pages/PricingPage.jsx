@@ -97,7 +97,7 @@ export default function PricingPage() {
             <div className="max-w-xl relative z-10">
               <p className="text-sm font-bold text-sky mb-2">Tutors only</p>
               <h3 className="text-2xl mb-2 text-white">30-day free trial</h3>
-              <p className="text-white/55">Get the full Premium experience free for 30 days — classroom, RavenAI and auto-invoicing all unlocked. Then choose Basic or Premium.</p>
+              <p className="text-white/55">Try the full Premium experience free for 30 days, everything unlocked, then choose Basic or Premium.</p>
             </div>
             <Link to="/signup?role=tutor" className="btn btn-teal shrink-0 relative z-10">Start your tutor trial</Link>
           </div>
