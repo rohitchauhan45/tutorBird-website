@@ -1,5 +1,5 @@
 import FaceIcon from './FaceIcon.jsx'
-import logoMark from '../assets/logo.png'
+import logoMark from '../assets/Mascot/mainlogo.svg'
 import {
   MousePointer2,
   Pencil,

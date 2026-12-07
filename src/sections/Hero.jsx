@@ -57,7 +57,7 @@ export default function Hero() {
   return (
     <section
       ref={sectionRef}
-      className="relative overflow-hidden bg-transparent pt-[4.75rem] md:pt-[8rem] pb-8 md:pb-12 px-6 md:px-10"
+      className="relative overflow-hidden bg-paper pt-[4.75rem] md:pt-[8rem] pb-8 md:pb-12 px-6 md:px-10"
     >
       <div className="pointer-events-none absolute left-4 md:left-8 top-24 w-28 h-28 md:w-40 md:h-40 rounded-full bg-coral/[0.16]" aria-hidden="true" />
       <div className="pointer-events-none absolute right-6 md:right-10 top-20 w-36 h-36 md:w-48 md:h-48 rounded-full bg-sheen/[0.16]" aria-hidden="true" />

@@ -1,5 +1,6 @@
 import { Check } from 'lucide-react'
 import { ProfileVisual, CalendarVisual, MessageVisual, NearbyVisual, PaymentsVisual, SafetyVisual } from '../components/Visuals.jsx'
+import Mascot from '../components/Mascot.jsx'
 
 const FEATURES = [
   {
@@ -169,14 +170,31 @@ export default function ParentFeatures() {
           <div className="absolute -right-10 -top-10 w-56 h-56 rounded-full bg-violet/25 blur-2xl" />
           <div className="absolute left-8 bottom-0 w-40 h-40 rounded-full bg-sheen/15 blur-2xl" />
           <div className="relative">
-            <div className="reveal mb-10">
-              <span className="inline-flex items-center gap-2 text-xs font-bold tracking-[0.16em] uppercase text-sheen border border-sheen/40 rounded-full px-3 py-1 mb-5">
-                RavenAI
-              </span>
-              <h3 className="text-3xl md:text-4xl mb-4 text-white">Our premium AI, built for both sides.</h3>
-              <p className="text-white/60 text-lg leading-relaxed mb-4 max-w-[910px]">
-                Practice questions and flashcards for parents and students. An unlimited virtual classroom assistant for tutors. Premium on both plans, free to trial.
-              </p>
+            <div className="reveal mb-10 flex flex-col md:flex-row md:items-start md:justify-between gap-6">
+              <div className="min-w-0 flex-1">
+                <span className="inline-flex items-center gap-2 text-xs font-bold tracking-[0.16em] uppercase text-sheen border border-sheen/40 rounded-full px-3 py-1 mb-5">
+                  RavenAI
+                </span>
+                <h3 className="text-3xl md:text-4xl mb-4 text-white">Our premium AI, built for both sides.</h3>
+                <p className="text-white/60 text-lg leading-relaxed mb-4 max-w-[910px]">
+                  Practice questions and flashcards for parents and students. An unlimited virtual classroom assistant for tutors. Premium on both plans, free to trial.
+                </p>
+              </div>
+              <div className="shrink-0 flex justify-center md:justify-end md:-mt-2 md:-mr-2">
+                <div className="relative flex items-center justify-center w-[9.5rem] h-[9.5rem] md:w-[11rem] md:h-[11rem] xl:w-[12.5rem] xl:h-[12.5rem]">
+                  <div
+                    className="absolute inset-[8%] rounded-full bg-[#4A3A78]"
+                    aria-hidden="true"
+                  />
+                  <Mascot
+                    pose="writing"
+                    flip
+                    size="lg"
+                    className="relative z-10 w-[9rem] md:w-[10.5rem] xl:w-[12rem]"
+                    alt="Raven writing"
+                  />
+                </div>
+              </div>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {RAVEN_AI_FEATURES.map(({ title, copy, Mock }) => (

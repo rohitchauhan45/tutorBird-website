@@ -23,7 +23,7 @@ const TONE = {
 
 export default function HscSpecialtiesPage() {
   return (
-    <main className="min-h-screen">
+    <main className="min-h-screen bg-paper">
       <header className="page-hero relative overflow-hidden bg-paper">
         <PageHeroBlob />
         <div className="max-w-7xl mx-auto relative">
@@ -57,7 +57,7 @@ export default function HscSpecialtiesPage() {
         </div>
       </section>
 
-      <section className="py-20 px-6 md:px-10">
+      <section className="py-20 px-6 md:px-10 bg-paper">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl md:text-4xl mb-3">Specialist skills</h2>
           <p className="text-lg text-raven/55 max-w-2xl mb-10">

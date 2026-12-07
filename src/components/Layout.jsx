@@ -7,10 +7,10 @@ export default function Layout() {
   useGsap()
 
   return (
-    <>
+    <div className="min-h-screen bg-paper">
       <Navbar />
       <Outlet />
       <Footer />
-    </>
+    </div>
   )
 }

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
+import Mascot from '../components/Mascot.jsx'
 
 const ROLES = {
   student: {
@@ -43,11 +44,18 @@ export default function SignupPage() {
   const copy = ROLES[role]
 
   return (
-    <main className="relative overflow-hidden min-h-screen flex items-start justify-center px-6 pt-20 md:pt-[5.5rem] pb-8">
+    <main className="relative overflow-hidden min-h-screen bg-paper flex items-start justify-center px-6 pt-20 md:pt-[5.5rem] pb-8">
       <div className="blob blob-teal w-64 h-64 -right-16 -top-10 !opacity-40" />
       <div className="blob blob-violet w-52 h-52 -left-14 bottom-0 !opacity-35" />
       <div className="blob blob-coral w-36 h-36 right-1/4 -bottom-8 !opacity-30" />
-      <div className="card w-full max-w-md p-8 relative z-10">
+      <div className="relative z-10 w-full max-w-md flex flex-col items-center">
+        <Mascot
+          pose="peeking"
+          size="lg"
+          className="relative z-20 w-[11.5rem] md:w-[14rem] -mb-6"
+          alt="Raven peeking"
+        />
+        <div className="card w-full p-8 relative z-10">
         <p className="eyebrow mb-2">{copy.eyebrow}</p>
         <h1 className="text-3xl mb-2">{copy.title}</h1>
         <p className="text-raven/50 mb-5">{copy.copy}</p>
@@ -121,6 +129,7 @@ export default function SignupPage() {
         <p className="text-sm text-raven/40 mt-3 text-center">
           Already have an account? <Link to="/login" className="font-bold text-raven/70">Log in</Link>
         </p>
+        </div>
       </div>
     </main>
   )

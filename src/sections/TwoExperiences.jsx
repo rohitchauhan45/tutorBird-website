@@ -32,7 +32,7 @@ function IconRow({ items, labelClass }) {
 
 export default function TwoExperiences() {
   return (
-    <section className="relative overflow-hidden pt-8 md:pt-12 pb-10 md:pb-14 px-6 md:px-10">
+    <section className="relative overflow-hidden pt-8 md:pt-12 pb-10 md:pb-14 px-6 md:px-10 bg-paper">
       <div className="max-w-7xl mx-auto relative">
         <div className="mb-12 reveal max-w-xl">
           <p className="eyebrow mb-3">Two experiences</p>

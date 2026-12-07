@@ -9,7 +9,7 @@ import FinalCta from '../sections/FinalCta.jsx'
 
 export default function HomePage() {
   return (
-    <main>
+    <main className="bg-paper">
       <Hero />
       <HowItWorks />
       <Discover />

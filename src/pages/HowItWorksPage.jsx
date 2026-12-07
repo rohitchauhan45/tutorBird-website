@@ -20,7 +20,7 @@ export default function HowItWorksPage() {
           <CalendarVisual />
         </div>
       </header>
-      <section className="pb-24 px-6 md:px-10">
+      <section className="pb-24 px-6 md:px-10 bg-paper">
         <div className="max-w-7xl mx-auto">
           <HowItWorksGrid large />
         </div>

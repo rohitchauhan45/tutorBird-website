@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { Users, MapPin, Calendar, CreditCard, Video, Sparkles, UserPlus, ShieldCheck, BadgeCheck, Search, CalendarCheck } from 'lucide-react'
 import { ClassroomVisual, WhiteboardVisual, LiveLessonPreview, CalendarVisual, PaymentsVisual, ProfileVisual } from '../components/Visuals.jsx'
 import FaceIcon from '../components/FaceIcon.jsx'
+import Mascot from '../components/Mascot.jsx'
 
 const BASICS = [
   { title: 'Get listed', copy: 'Create a tutor profile families can actually find.', Visual: ProfileVisual, icon: Users, tone: 'bg-violet/15 text-violet' },
@@ -91,16 +92,24 @@ const FLOW = [
 
 export default function BecomeTutorPage() {
   return (
-    <main>
-      <header className="overflow-hidden relative bg-paper px-6 md:px-10 pt-20 md:pt-[5.5rem] pb-10 md:pb-14">
+    <main className="bg-paper">
+      <header className="overflow-x-hidden relative bg-paper px-6 md:px-10 pt-20 md:pt-[5.5rem] pb-10 md:pb-14">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative">
-          <div>
+          <div className="relative">
             <p className="eyebrow mb-4">Become a tutor</p>
             <h1 className="text-4xl md:text-6xl mb-5">Build your practice with Raven.</h1>
             <p className="text-xl text-raven/55 mb-8 max-w-lg">
               Get discovered by families looking for HSC, debating, and public speaking tutors. Run bookings, payments, and lessons in one place.
             </p>
             <Link to="/signup?role=tutor" className="btn btn-teal">Join now</Link>
+            <div className="pointer-events-none absolute left-56 md:left-64 lg:left-72 bottom-[-3.5rem] md:bottom-[-4.5rem]">
+              <Mascot
+                pose="working"
+                size="lg"
+                className="w-[9rem] md:w-[11rem]"
+                alt="Raven working"
+              />
+            </div>
           </div>
           <ClassroomVisual />
         </div>
@@ -164,7 +173,7 @@ export default function BecomeTutorPage() {
         </div>
       </section>
 
-      <section className="py-20 px-6 md:px-10">
+      <section className="py-20 px-6 md:px-10 bg-paper">
         <div className="max-w-7xl mx-auto">
           <p className="eyebrow mb-3">Premium</p>
           <h2 className="text-3xl md:text-5xl mb-4">Unlock the classroom.</h2>
@@ -249,7 +258,7 @@ export default function BecomeTutorPage() {
         </div>
       </section>
 
-      <section className="pb-24 px-6 md:px-10">
+      <section className="pb-24 px-6 md:px-10 bg-paper">
         <div className="max-w-7xl mx-auto relative overflow-hidden card card-dark p-10 md:p-14 text-center">
           <div className="blob blob-violet w-64 h-64 -right-12 -top-16 !opacity-50" />
           <div className="blob blob-teal w-52 h-52 -left-10 -bottom-12 !opacity-45" />

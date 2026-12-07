@@ -4,7 +4,7 @@ import { PageHeroBlob } from '../components/OrganicShapes.jsx'
 
 export default function FindTutorPage() {
   return (
-    <main className="min-h-screen">
+    <main className="min-h-screen bg-paper">
       <header className="page-hero bg-paper border-b border-raven/[0.06] relative overflow-hidden">
         <PageHeroBlob />
         <div className="max-w-7xl mx-auto relative">
