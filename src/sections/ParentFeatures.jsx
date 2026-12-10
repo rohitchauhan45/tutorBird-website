@@ -181,16 +181,16 @@ export default function ParentFeatures() {
                 </p>
               </div>
               <div className="shrink-0 flex justify-center md:justify-end md:-mt-2 md:-mr-2">
-                <div className="relative flex items-center justify-center w-[9.5rem] h-[9.5rem] md:w-[11rem] md:h-[11rem] xl:w-[12.5rem] xl:h-[12.5rem]">
+                <div className="relative flex items-center justify-center w-[9rem] h-[9rem] md:w-[11rem] md:h-[11rem] float-card">
                   <div
-                    className="absolute inset-[8%] rounded-full bg-[#4A3A78]"
+                    className="absolute inset-[4%] rounded-full bg-[#C4B5E8]/30 blur-xl"
                     aria-hidden="true"
                   />
                   <Mascot
                     pose="writing"
                     flip
                     size="lg"
-                    className="relative z-10 w-[9rem] md:w-[10.5rem] xl:w-[12rem]"
+                    className="relative z-10 w-[9rem] md:w-[11rem]"
                     alt="Raven writing"
                   />
                 </div>

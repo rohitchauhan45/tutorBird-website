@@ -27,40 +27,39 @@ export default function HscSpecialties() {
     <section id="hsc-specialties" className="pt-8 md:pt-6 pb-16 md:pb-20 px-6 md:px-10 relative overflow-hidden bg-paper">
       <SectionBlob tone="coral" className="w-56 h-56 left-10 bottom-0" />
       <div className="max-w-7xl mx-auto relative">
-        <div className="mb-12 reveal max-w-2xl">
-          <p className="eyebrow mb-3">Specialties</p>
-          <h2 className="text-3xl md:text-5xl mb-4">The subjects students actually need.</h2>
-          <p className="text-lg text-raven/55">
-            Raven specialises in HSC tutoring, plus first-class debating
-            and public speaking coaching
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_14rem] xl:grid-cols-[minmax(0,1fr)_16rem] gap-5 mb-16 items-end">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {EXAM_FOCUS.map((item) => {
-              const Icon = EXAM_ICONS[item.icon]
-              return (
-                <div key={item.label} className="reveal card p-5 h-full">
-                  <div className={`icon-orb mb-4 ${TONE[item.tone]}`}>
-                    <Icon size={22} strokeWidth={1.8} aria-hidden="true" />
-                  </div>
-                  <h3 className="text-xl mb-2">{item.label}</h3>
-                  <p className="text-[0.98rem] text-raven/55 leading-relaxed">{item.copy}</p>
-                </div>
-              )
-            })}
+        <div className="mb-12 reveal relative flex items-start justify-between gap-6">
+          <div className="max-w-2xl min-w-0">
+            <p className="eyebrow mb-3">Specialties</p>
+            <h2 className="text-3xl md:text-5xl mb-4">The subjects students actually need.</h2>
+            <p className="text-lg text-raven/55">
+              Raven specialises in HSC tutoring, plus first-class debating
+              and public speaking coaching
+            </p>
           </div>
-
-          <div className="reveal flex justify-center lg:justify-end lg:translate-x-3 lg:translate-y-4 xl:translate-x-4 xl:translate-y-5">
+          <div className="hidden md:block shrink-0 -mt-2 float-card">
             <Mascot
               pose="reading"
               flip
-              size="xl"
-              className="w-[13rem] xl:w-[15rem]"
+              size="lg"
+              className="w-[9rem] md:w-[11rem]"
               alt="Raven reading"
             />
           </div>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-16">
+          {EXAM_FOCUS.map((item) => {
+            const Icon = EXAM_ICONS[item.icon]
+            return (
+              <div key={item.label} className="reveal card p-5 h-full">
+                <div className={`icon-orb mb-4 ${TONE[item.tone]}`}>
+                  <Icon size={22} strokeWidth={1.8} aria-hidden="true" />
+                </div>
+                <h3 className="text-xl mb-2">{item.label}</h3>
+                <p className="text-[0.98rem] text-raven/55 leading-relaxed">{item.copy}</p>
+              </div>
+            )
+          })}
         </div>
 
         <div className="mb-6 reveal max-w-2xl">

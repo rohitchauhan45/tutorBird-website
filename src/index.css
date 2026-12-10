@@ -265,7 +265,8 @@ h1, h2, h3, h4, .font-display {
   .typed-caret,
   .blob,
   .float-card,
-  .float-card-delayed { animation: none; }
+  .float-card-delayed,
+  .float-peek { animation: none; }
 }
 
 @keyframes blob-float {
@@ -281,6 +282,16 @@ h1, h2, h3, h4, .font-display {
 @keyframes float-y {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-10px); }
+}
+
+/* Peeking mascot: bob into the card, never lift off */
+.float-peek {
+  animation: float-peek 5.5s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+@keyframes float-peek {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(4px); }
 }
 
 .check-row {

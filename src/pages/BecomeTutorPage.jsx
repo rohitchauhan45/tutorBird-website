@@ -102,7 +102,7 @@ export default function BecomeTutorPage() {
               Get discovered by families looking for HSC, debating, and public speaking tutors. Run bookings, payments, and lessons in one place.
             </p>
             <Link to="/signup?role=tutor" className="btn btn-teal">Join now</Link>
-            <div className="pointer-events-none absolute left-56 md:left-64 lg:left-72 bottom-[-3.5rem] md:bottom-[-4.5rem]">
+            <div className="pointer-events-none absolute left-56 md:left-64 lg:left-72 bottom-[-3.5rem] md:bottom-[-4.5rem] float-card">
               <Mascot
                 pose="working"
                 size="lg"
@@ -165,6 +165,22 @@ export default function BecomeTutorPage() {
         <div className="blob blob-violet w-72 h-72 -right-16 -top-12 !opacity-45" />
         <div className="blob blob-teal w-56 h-56 -left-10 bottom-0 !opacity-40" />
         <div className="blob blob-coral w-40 h-40 right-1/4 -bottom-10 !opacity-30" />
+
+        <div className="pointer-events-none absolute top-12 left-[calc(50%-28rem)] md:top-14 md:left-[calc(50%-30rem)] xl:left-[calc(50%-32rem)] z-10 hidden md:block">
+          <div className="relative flex items-center justify-center w-[9rem] h-[9rem] md:w-[11rem] md:h-[11rem] float-card">
+            <div
+              className="absolute inset-[4%] rounded-full bg-[#C4B5E8]/30 blur-xl"
+              aria-hidden="true"
+            />
+            <Mascot
+              pose="welcoming"
+              size="lg"
+              className="relative z-10 w-[9rem] md:w-[11rem]"
+              alt="Raven welcoming"
+            />
+          </div>
+        </div>
+
         <div className="max-w-2xl mx-auto relative z-10">
           <p className="logo-mark text-4xl mb-6 text-white">Raven<span>.</span></p>
           <h2 className="text-3xl md:text-5xl mb-4 text-white">Ready to get started?</h2>

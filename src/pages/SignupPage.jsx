@@ -49,12 +49,14 @@ export default function SignupPage() {
       <div className="blob blob-violet w-52 h-52 -left-14 bottom-0 !opacity-35" />
       <div className="blob blob-coral w-36 h-36 right-1/4 -bottom-8 !opacity-30" />
       <div className="relative z-10 w-full max-w-md flex flex-col items-center">
-        <Mascot
-          pose="peeking"
-          size="lg"
-          className="relative z-20 w-[11.5rem] md:w-[14rem] -mb-6"
-          alt="Raven peeking"
-        />
+        <div className="relative z-20 -mb-5 float-peek">
+          <Mascot
+            pose="peeking"
+            size="lg"
+            className="w-[9rem] md:w-[11rem]"
+            alt="Raven peeking"
+          />
+        </div>
         <div className="card w-full p-8 relative z-10">
         <p className="eyebrow mb-2">{copy.eyebrow}</p>
         <h1 className="text-3xl mb-2">{copy.title}</h1>

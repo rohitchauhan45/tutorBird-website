@@ -30,7 +30,7 @@ export function HeroVisual() {
   return (
     <div className="relative h-[460px] md:h-[560px] w-full">
       <div className="absolute left-0 top-0 z-30 float-card">
-        <div className="w-36 h-36 md:w-44 md:h-44 rounded-3xl bg-white border border-raven/[0.06] shadow-soft flex items-center justify-center overflow-hidden p-0.5">
+        <div className="w-36 h-36 md:w-44 md:h-44 rounded-3xl bg-paper border border-raven/10 shadow-soft flex items-center justify-center overflow-hidden p-0.5">
           <img src={logoMark} alt="Raven" className="w-full h-full object-contain scale-110" />
         </div>
       </div>
