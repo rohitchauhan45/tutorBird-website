@@ -254,7 +254,11 @@ export default function TermsPage() {
                 By creating an account, joining our waitlist, booking a lesson or otherwise using the Platform, you agree to these Terms. If you do not agree, please do not use the Platform.
               </Clause>
               <Clause n="1.3">
-                Our Privacy Policy explains how we handle personal information.
+                Our{' '}
+                <Link to="/privacy" className="text-violet font-semibold hover:underline">
+                  Privacy Policy
+                </Link>{' '}
+                explains how we handle personal information.
               </Clause>
               <Clause n="1.4">
                 In these Terms:
@@ -494,7 +498,11 @@ export default function TermsPage() {
                 You must not secretly record a Lesson or use another tool to do so.
               </Clause>
               <Clause n="11.6">
-                We may use a recording to investigate a safety report or dispute, or where the law requires it. Our Privacy Policy explains how recordings are stored and deleted.
+                We may use a recording to investigate a safety report or dispute, or where the law requires it. Our{' '}
+                <Link to="/privacy" className="text-violet font-semibold hover:underline">
+                  Privacy Policy
+                </Link>{' '}
+                explains how recordings are stored and deleted.
               </Clause>
             </Section>
 

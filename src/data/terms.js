@@ -1,7 +1,7 @@
 export const TERMS_INTRO =
   'These Terms apply to the Raven Tutors website, mobile app, waitlist and all related services (together, the Platform). Please read them before you use the Platform.'
 
-export const TERMS_EFFECTIVE = 'app launch date'
+export const TERMS_EFFECTIVE = '15 January 2027'
 
 export const KEY_POINTS = [
   {

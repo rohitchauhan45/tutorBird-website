@@ -7,7 +7,7 @@ import Mascot from '../components/Mascot.jsx'
 const BASICS = [
   { title: 'Get listed', copy: 'Create a tutor profile families can actually find.', Visual: ProfileVisual, icon: Users, tone: 'bg-violet/15 text-violet' },
   { title: 'Find students near you', copy: 'Match with students by suburb radius. Approximate distance only.', Visual: null, icon: MapPin, tone: 'bg-coral/15 text-coral' },
-  { title: 'Calendar & bookings', copy: 'An built-in calendar for availability, sessions, and reminders.', Visual: CalendarVisual, icon: Calendar, tone: 'bg-sky text-iridescence' },
+  { title: 'Calendar & bookings', copy: 'A built-in calendar for availability, sessions, and reminders.', Visual: CalendarVisual, icon: Calendar, tone: 'bg-sky text-iridescence' },
   { title: 'Payments & reminders', copy: 'Invoice through the app and nudge families automatically.', Visual: PaymentsVisual, icon: CreditCard, tone: 'bg-violet/15 text-violet' },
 ]
 
@@ -19,7 +19,7 @@ const NEARBY = [
 
 const PREMIUM = [
   { title: 'Auto-invoicing', copy: 'Send parents a bill from a template, automatically after each lesson.', icon: CreditCard, tone: 'bg-[#F8E4E1] text-coral', visual: 'invoice' },
-  { title: 'RavenAI', copy: 'Unlimited virtual classroom assistant. Help while you teach, right beside the whiteboard.', icon: Sparkles, tone: 'bg-[#EDE6FB] text-violet', visual: 'ai' },
+  { title: 'RavenAI', copy: 'Full access to RavenAI, build practice questions and flashcards for your students in seconds.', icon: Sparkles, tone: 'bg-[#EDE6FB] text-violet', visual: 'ai' },
   { title: 'Everything in Basic', copy: 'Listed and discovered, bookings, in-app calendar, and a tutor profile. Keep 100% of your lesson rate.', icon: BadgeCheck, tone: 'bg-sky text-iridescence', visual: 'basic' },
 ]
 
@@ -28,7 +28,7 @@ function PremiumVisual({ kind }) {
     return (
       <div className="mt-5 rounded-xl bg-midnight p-3 text-white">
         <p className="text-[10px] font-bold uppercase tracking-wide text-sky mb-1.5">RavenAI</p>
-        <p className="text-xs text-white/70 leading-snug">Classroom assistant on · unlimited</p>
+        <p className="text-xs text-white/70 leading-snug">Practice & flashcards · unlimited</p>
       </div>
     )
   }
@@ -193,7 +193,7 @@ export default function BecomeTutorPage() {
         <div className="max-w-7xl mx-auto">
           <p className="eyebrow mb-3">Premium</p>
           <h2 className="text-3xl md:text-5xl mb-4">Unlock the classroom.</h2>
-          <p className="text-lg text-raven/55 max-w-2xl mb-10">Your own lesson space, plus invoicing, RavenAI in the classroom.</p>
+          <p className="text-lg text-raven/55 max-w-2xl mb-10">Your own lesson space, plus invoicing and access to RavenAI.</p>
           <div className="card p-6 md:p-8 mb-5 grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-8 items-center">
             <div>
               <div className="icon-orb bg-violet/15 text-violet mb-5">

@@ -14,7 +14,7 @@ const FEATURES = [
   {
     kicker: 'Calendar',
     title: 'Easy scheduling.',
-    copy: 'Book sessions around your week with an built-in calendar, with no back-and-forth over times.',
+    copy: 'Book sessions around your week with a built-in calendar, with no back-and-forth over times.',
     points: ['Pick a time that actually works', 'Upcoming sessions in one view', 'Automatic reminders before lessons'],
     Visual: CalendarVisual,
     flip: true,
@@ -22,8 +22,8 @@ const FEATURES = [
   {
     kicker: 'Connect',
     title: 'Message your tutor.',
-    copy: 'Reach out directly in app. Start the conversation, ask about availability, and book when it feels right.',
-    points: ['Direct in app messages', 'Keep every conversation in one place', 'Clear next steps towards booking'],
+    copy: 'Reach out directly in-app. Start the conversation, ask about availability, and book when it feels right.',
+    points: ['Direct in-app messages', 'Keep every conversation in one place', 'Clear next steps towards booking'],
     Visual: MessageVisual,
     flip: false,
   },
@@ -39,7 +39,7 @@ const FEATURES = [
     kicker: 'Payments',
     title: 'Pay through the app.',
     copy: 'Auto invoicing and in-app payments keep lessons, invoices, and reminders together.',
-    points: ['Professional invoices in a few taps', 'Pay securely in app', 'Reminders after each session'],
+    points: ['Professional invoices in a few taps', 'Pay securely in-app', 'Reminders after each session'],
     Visual: PaymentsVisual,
     flip: false,
   },

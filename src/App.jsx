@@ -9,6 +9,7 @@ import PricingPage from './pages/PricingPage.jsx'
 // import SignupPage from './pages/SignupPage.jsx'
 import WaitlistPage from './pages/WaitlistPage.jsx'
 import TermsPage from './pages/TermsPage.jsx'
+import PrivacyPage from './pages/PrivacyPage.jsx'
 
 export default function App() {
   return (
@@ -28,6 +29,8 @@ export default function App() {
           {/* <Route path="/signup" element={<SignupPage />} /> */}
           <Route path="/login" element={<Navigate to="/waitlist" replace />} />
           <Route path="/signup" element={<Navigate to="/waitlist" replace />} />
+          <Route path="/privacy" element={<PrivacyPage />} />
+          <Route path="/privacy-policy" element={<Navigate to="/privacy" replace />} />
           <Route path="/terms-and-condition" element={<TermsPage />} />
           <Route path="/terms" element={<Navigate to="/terms-and-condition" replace />} />
         </Route>

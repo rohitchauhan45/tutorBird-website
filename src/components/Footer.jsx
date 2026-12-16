@@ -30,7 +30,8 @@ export default function Footer() {
         <div>
           <p className="text-xs font-bold tracking-[0.16em] uppercase text-raven/40 mb-5">Legal</p>
           <ul className="space-y-3 text-base text-raven/60">
-            <li><Link to="/terms-and-condition">Terms and condition</Link></li>
+            <li><Link to="/terms-and-condition">Terms and Conditions</Link></li>
+            <li><Link to="/privacy">Privacy Policy</Link></li>
           </ul>
         </div>
       </div>

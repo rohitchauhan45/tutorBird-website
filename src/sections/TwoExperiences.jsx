@@ -49,7 +49,12 @@ export default function TwoExperiences() {
               <li className="check-row">Book with the calendar</li>
               <li className="check-row">Learn online or in person</li>
             </ul>
-            <Link to="/waitlist" className="btn btn-teal">Join waitlist</Link>
+            <span
+              className="inline-flex items-center rounded-full bg-[#EBEAF2] px-5 py-2.5 text-12px font-semibold text-[#9592A6] pointer-events-none select-none"
+              aria-disabled="true"
+            >
+              Coming soon
+            </span>
           </div>
           <div className="reveal card card-dark p-8 md:p-10">
             <IconRow items={TUTOR_ICONS} labelClass="text-sky" />
@@ -61,7 +66,7 @@ export default function TwoExperiences() {
               <li className="check-row">Teach with classroom tools</li>
               <li className="check-row">Grow your practice</li>
             </ul>
-            <Link to="/become-a-tutor" className="btn btn-white">Become a tutor</Link>
+            <Link to="/waitlist" className="btn btn-violet">Join waitlist</Link>
           </div>
         </div>
       </div>

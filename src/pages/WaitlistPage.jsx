@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import Mascot from '../components/Mascot.jsx'
 
 export default function WaitlistPage() {
@@ -27,7 +28,7 @@ export default function WaitlistPage() {
           <p className="eyebrow mb-2">Launching soon</p>
           <h1 className="text-3xl mb-2">Join the waitlist</h1>
           <p className="text-raven/50 mb-6">
-            Be first in line when Raven opens for tutors. Leave your details and we&apos;ll be in touch.
+            Be first in line when Raven opens for tutors. Tell us a little about you and we&apos;ll be in touch soon.
           </p>
 
           {done ? (
@@ -35,7 +36,7 @@ export default function WaitlistPage() {
           ) : (
             <form className="space-y-4" onSubmit={onSubmit}>
               <div>
-                <label htmlFor="wl-name" className="block text-sm font-semibold text-raven/50 mb-1.5">
+                <label htmlFor="wl-name" className="block text-sm font-semibold text-raven/80 mb-1.5">
                   Full name <span className="text-coral" aria-hidden="true">*</span>
                 </label>
                 <input
@@ -48,7 +49,7 @@ export default function WaitlistPage() {
                 />
               </div>
               <div>
-                <label htmlFor="wl-email" className="block text-sm font-semibold text-raven/50 mb-1.5">
+                <label htmlFor="wl-email" className="block text-sm font-semibold text-raven/80 mb-1.5">
                   Email <span className="text-coral" aria-hidden="true">*</span>
                 </label>
                 <input
@@ -62,8 +63,8 @@ export default function WaitlistPage() {
                 />
               </div>
               <div>
-                <label htmlFor="wl-phone" className="block text-sm font-semibold text-raven/50 mb-1.5">
-                  Phone number
+                <label htmlFor="wl-phone" className="block text-sm font-semibold text-raven/80 mb-1.5">
+                  Phone number (optional)
                 </label>
                 <input
                   id="wl-phone"
@@ -74,9 +75,28 @@ export default function WaitlistPage() {
                   autoComplete="tel"
                 />
               </div>
+              <div>
+                <label htmlFor="wl-about" className="block text-sm font-semibold text-raven/80 mb-1.5">
+                  Tell us a little about you (optional)
+                </label>
+                <textarea
+                  id="wl-about"
+                  name="about"
+                  rows={3}
+                  className="field resize-y min-h-[5.5rem]"
+                  placeholder="What you teach, your experience, or anything else"
+                />
+              </div>
               <button type="submit" className="btn btn-teal w-full mt-2">
                 Join waitlist
               </button>
+              <p className="text-sm text-raven/50 leading-relaxed text-center pt-1">
+                Raven Tutors will use your details to manage the waitlist and contact you about our launch. See our{' '}
+                <Link to="/privacy" className="text-violet font-bold hover:underline">
+                  Privacy Policy
+                </Link>{' '}
+                to learn how we handle your information.
+              </p>
             </form>
           )}
         </div>
