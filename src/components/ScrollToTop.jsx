@@ -1,5 +1,6 @@
 import { useLayoutEffect } from 'react'
 import { useLocation } from 'react-router-dom'
+import { SECTION_PATHS } from './SectionLink.jsx'
 
 /** Home sections linked from the navbar. Fill viewport on jump only. */
 const ISOLATE_SECTIONS = new Set(['how-it-works', 'find-a-tutor', 'hsc-specialties'])
@@ -9,8 +10,14 @@ const FILL_CLASS = 'section-isolate-fill'
 /** Ignore intent briefly after instant jump. */
 const ARM_MS = 100
 
+function sectionIdFromLocation(pathname, state) {
+  if (SECTION_PATHS[pathname]) return SECTION_PATHS[pathname]
+  if (pathname === '/pricing' && state?.scrollTo) return state.scrollTo
+  return null
+}
+
 export default function ScrollToTop() {
-  const { pathname, hash } = useLocation()
+  const { pathname, state } = useLocation()
 
   useLayoutEffect(() => {
     if ('scrollRestoration' in window.history) {
@@ -70,7 +77,9 @@ export default function ScrollToTop() {
       document.body.scrollTop = 0
     }
 
-    if (!hash) {
+    const id = sectionIdFromLocation(pathname, state)
+
+    if (!id) {
       toTop()
       frame = requestAnimationFrame(toTop)
       return () => {
@@ -81,16 +90,14 @@ export default function ScrollToTop() {
       }
     }
 
-    const id = hash.replace('#', '')
-
     const tryIsolate = (el) => {
       if (filled) return
-      if (pathname !== '/' || !ISOLATE_SECTIONS.has(id)) return
+      const onHome = pathname === '/' || Boolean(SECTION_PATHS[pathname])
+      if (!onHome || !ISOLATE_SECTIONS.has(id)) return
 
       const marginTop = Number.parseFloat(getComputedStyle(el).scrollMarginTop) || 88
       const targetHeight = Math.ceil(window.innerHeight - marginTop)
 
-      // Only pad when the next section would otherwise peek into view.
       if (el.offsetHeight >= targetHeight) return
 
       el.classList.add(FILL_CLASS)
@@ -121,7 +128,7 @@ export default function ScrollToTop() {
       clearFill()
       detachIntent()
     }
-  }, [pathname, hash])
+  }, [pathname, state])
 
   return null
 }

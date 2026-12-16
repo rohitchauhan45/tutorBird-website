@@ -16,7 +16,7 @@ export default function HowItWorks() {
           <p className="eyebrow mb-3">How it works</p>
           <h2 className="text-3xl md:text-5xl mb-4">Find. Connect. Book. Learn.</h2>
           <p className="text-lg text-raven/55">
-            The same simple journey, now with an in built calendar so sessions fit around your week.
+            The same simple journey, now with an built-in calendar so sessions fit around your week.
           </p>
         </div>
         <HowItWorksGrid />

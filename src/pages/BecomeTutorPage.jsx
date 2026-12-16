@@ -7,7 +7,7 @@ import Mascot from '../components/Mascot.jsx'
 const BASICS = [
   { title: 'Get listed', copy: 'Create a tutor profile families can actually find.', Visual: ProfileVisual, icon: Users, tone: 'bg-violet/15 text-violet' },
   { title: 'Find students near you', copy: 'Match with students by suburb radius. Approximate distance only.', Visual: null, icon: MapPin, tone: 'bg-coral/15 text-coral' },
-  { title: 'Calendar & bookings', copy: 'An in built calendar for availability, sessions, and reminders.', Visual: CalendarVisual, icon: Calendar, tone: 'bg-sky text-iridescence' },
+  { title: 'Calendar & bookings', copy: 'An built-in calendar for availability, sessions, and reminders.', Visual: CalendarVisual, icon: Calendar, tone: 'bg-sky text-iridescence' },
   { title: 'Payments & reminders', copy: 'Invoice through the app and nudge families automatically.', Visual: PaymentsVisual, icon: CreditCard, tone: 'bg-violet/15 text-violet' },
 ]
 
@@ -84,7 +84,7 @@ const FLOW = [
   {
     n: '05',
     t: 'Get booked',
-    copy: 'Take sessions on the in built calendar, online or in person.',
+    copy: 'Take sessions on the built-in calendar, online or in person.',
     icon: CalendarCheck,
     tone: 'bg-violet/15 text-violet',
   },
@@ -101,7 +101,7 @@ export default function BecomeTutorPage() {
             <p className="text-xl text-raven/55 mb-8 max-w-lg">
               Get discovered by families looking for HSC, debating, and public speaking tutors. Run bookings, payments, and lessons in one place.
             </p>
-            <Link to="/signup?role=tutor" className="btn btn-teal">Join now</Link>
+            <Link to="/waitlist" className="btn btn-teal">Join now</Link>
             <div className="pointer-events-none absolute left-56 md:left-64 lg:left-72 bottom-[-3.5rem] md:bottom-[-4.5rem] float-card">
               <Mascot
                 pose="working"
@@ -185,7 +185,7 @@ export default function BecomeTutorPage() {
           <p className="logo-mark text-4xl mb-6 text-white">Raven<span>.</span></p>
           <h2 className="text-3xl md:text-5xl mb-4 text-white">Ready to get started?</h2>
           <p className="text-xl text-white/55 mb-8">30-day free trial with everything unlocked. Keep what you love.</p>
-          <Link to="/signup?role=tutor" className="btn btn-teal">Join now</Link>
+          <Link to="/waitlist" className="btn btn-teal">Join now</Link>
         </div>
       </section>
 
@@ -284,8 +284,8 @@ export default function BecomeTutorPage() {
             <h2 className="text-3xl md:text-4xl mb-4 text-white">Join Raven as a tutor.</h2>
             <p className="text-white/55 mb-8">Start with a 30-day free trial, everything unlocked, then pick Basic or Premium.</p>
             <div className="flex flex-wrap justify-center gap-3">
-              <Link to="/signup?role=tutor" className="btn btn-teal">Join now</Link>
-              <Link to="/pricing#tutor-plans" className="btn btn-white">View tutor pricing</Link>
+              <Link to="/waitlist" className="btn btn-teal">Join now</Link>
+              <Link to="/pricing" state={{ scrollTo: 'tutor-plans' }} className="btn btn-white">View tutor pricing</Link>
             </div>
           </div>
         </div>

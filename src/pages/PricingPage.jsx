@@ -64,7 +64,7 @@ export default function PricingPage() {
                 <li className="check-row">Message them</li>
                 <li className="check-row">Book and pay for sessions.</li>
               </ul>
-              <Link to="/signup" className="btn btn-outline w-full">Sign up</Link>
+              <Link to="/waitlist" className="btn btn-outline w-full">Sign up</Link>
             </div>
             <div className="card card-dark p-8 flex flex-col relative">
               <span className="absolute top-0 right-0 text-xs font-bold tracking-wide uppercase bg-violet text-white px-3 py-1.5 rounded-bl-2xl rounded-tr-[1.15rem]">Popular</span>
@@ -80,11 +80,11 @@ export default function PricingPage() {
               </div>
               <p className="text-white/55 mb-8">Everything in Free, plus :</p>
               <ul className="space-y-3 mb-10 flex-1">
-                <li className="check-row">RavenAI (practice + flashcards)</li>
+                <li className="check-row">RavenAI</li>
                 <li className="check-row">Session recordings</li>
                 <li className="check-row">Weekly progress reports</li>
               </ul>
-              <Link to="/signup" className="btn btn-teal w-full">Upgrade to Premium</Link>
+              <Link to="/waitlist" className="btn btn-teal w-full">Upgrade to Premium</Link>
             </div>
           </div>
 
@@ -99,7 +99,7 @@ export default function PricingPage() {
               <h3 className="text-2xl mb-2 text-white">30-day free trial</h3>
               <p className="text-white/55">Try the full Premium experience free for 30 days, everything unlocked, then choose Basic or Premium.</p>
             </div>
-            <Link to="/signup?role=tutor" className="btn btn-teal shrink-0 relative z-10">Start your tutor trial</Link>
+            <Link to="/waitlist" className="btn btn-teal shrink-0 relative z-10">Start your tutor trial</Link>
           </div>
           <BillingToggle billing={billing} setBilling={setBilling} />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -115,7 +115,7 @@ export default function PricingPage() {
                 <li className="check-row">Profile</li>
                 <li className="check-row">Keep 100% of your lesson rate.</li>
               </ul>
-              <Link to="/signup?role=tutor" className="btn btn-outline w-full">Start your tutor trial</Link>
+              <Link to="/waitlist" className="btn btn-outline w-full">Start your tutor trial</Link>
             </div>
             <div className="card p-8 flex flex-col">
               <p className="text-sm font-bold text-iridescence mb-2">After your tutor trial</p>
@@ -127,7 +127,7 @@ export default function PricingPage() {
                 <li className="check-row">RavenAI</li>
                 <li className="check-row">Auto-invoicing</li>
               </ul>
-              <Link to="/signup?role=tutor" className="btn btn-outline w-full">Start your tutor trial</Link>
+              <Link to="/waitlist" className="btn btn-outline w-full">Start your tutor trial</Link>
             </div>
           </div>
         </div>

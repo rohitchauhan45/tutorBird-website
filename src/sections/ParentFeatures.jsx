@@ -14,7 +14,7 @@ const FEATURES = [
   {
     kicker: 'Calendar',
     title: 'Easy scheduling.',
-    copy: 'Book sessions around your week with an in built calendar, with no back-and-forth over times.',
+    copy: 'Book sessions around your week with an built-in calendar, with no back-and-forth over times.',
     points: ['Pick a time that actually works', 'Upcoming sessions in one view', 'Automatic reminders before lessons'],
     Visual: CalendarVisual,
     flip: true,
@@ -89,14 +89,14 @@ function FlashcardsMock() {
   )
 }
 
-function AssistantMock() {
+function ProgressMock() {
   return (
     <div className="rounded-xl bg-white/[0.04] border border-white/10 p-3 space-y-2 mb-3 flex flex-col">
       <div className="self-end max-w-[88%] rounded-2xl rounded-br-md bg-white/10 px-3 py-2 text-[11px] text-white/80 leading-snug">
-        How does mitosis work?
+        What improved this week?
       </div>
       <div className="self-start max-w-[90%] rounded-2xl rounded-bl-md bg-violet px-3 py-2 text-[11px] text-white leading-snug">
-        It’s split into 4 phases…
+        Circle theorems. Keep practising Q4.
       </div>
     </div>
   )
@@ -126,9 +126,9 @@ const RAVEN_AI_FEATURES = [
     Mock: FlashcardsMock,
   },
   {
-    title: 'Classroom assistant',
-    copy: 'Unlimited help for tutors and students inside the live classroom.',
-    Mock: AssistantMock,
+    title: 'Weekly progress',
+    copy: 'A short weekly recap so parents can see what improved.',
+    Mock: ProgressMock,
   },
   {
     title: 'Free to trial',
@@ -177,7 +177,7 @@ export default function ParentFeatures() {
                 </span>
                 <h3 className="text-3xl md:text-4xl mb-4 text-white">Our premium AI, built for both sides.</h3>
                 <p className="text-white/60 text-lg leading-relaxed mb-4 max-w-[910px]">
-                  Practice questions and flashcards for parents and students. An unlimited virtual classroom assistant for tutors. Premium on both plans, free to trial.
+                  Practice questions and flashcards for parents and students. Premium on both plans, free to trial.
                 </p>
               </div>
               <div className="shrink-0 flex justify-center md:justify-end md:-mt-2 md:-mr-2">

@@ -5,9 +5,9 @@ import Logo from './Logo.jsx'
 import SectionLink from './SectionLink.jsx'
 
 const SECTIONS = [
-  { hash: '#find-a-tutor', label: 'Find a Tutor' },
-  { hash: '#how-it-works', label: 'How it Works' },
-  { hash: '#hsc-specialties', label: 'Specialties' },
+  { to: '/find-a-tutor', label: 'Find a Tutor' },
+  { to: '/how-it-works', label: 'How it Works' },
+  { to: '/hsc-specialties', label: 'Specialties' },
 ]
 
 export default function Navbar() {
@@ -16,12 +16,6 @@ export default function Navbar() {
   const location = useLocation()
 
   const close = () => setOpen(false)
-
-  const goToTutorPricing = () => {
-    if (location.pathname !== '/pricing') return
-    const section = document.getElementById('tutor-plans')
-    if (section) section.scrollIntoView({ behavior: 'instant', block: 'start' })
-  }
 
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : ''
@@ -47,28 +41,40 @@ export default function Navbar() {
         <Logo />
         <div className="hidden lg:flex items-center gap-7 flex-1">
           {SECTIONS.map((item) => (
-            <SectionLink key={item.hash} hash={item.hash} className="nav-link">
+            <SectionLink key={item.to} to={item.to} className="nav-link">
               {item.label}
             </SectionLink>
           ))}
-          <NavLink to="/pricing" onClick={goToTutorPricing} className={({ isActive }) => `nav-link ${isActive ? 'is-active' : ''}`}>
+          <NavLink
+            to="/pricing"
+            state={{ scrollTo: 'tutor-plans' }}
+            className={({ isActive }) => `nav-link ${isActive ? 'is-active' : ''}`}
+          >
             Pricing
           </NavLink>
-        </div>
-
-        <div className="hidden lg:flex items-center gap-5 ml-auto">
           <NavLink
             to="/become-a-tutor"
             className={({ isActive }) => `nav-link ${isActive ? 'is-active' : ''}`}
           >
-            Become a Tutor
+            Tutor
           </NavLink>
-          <Link to="/signup" className="btn btn-violet !py-2.5 !px-4 text-sm">
-            Sign up
+        </div>
+
+        <div className="hidden lg:flex items-center gap-5 ml-auto">
+          <span
+            className="nav-link pointer-events-none select-none text-raven/40"
+            aria-disabled="true"
+          >
+            Students · coming soon
+          </span>
+          <Link to="/waitlist" className="btn btn-violet !py-2.5 !px-4 text-sm">
+            Become a tutor
           </Link>
+          {/* Temporary: login paused — waitlist only
           <Link to="/login" className="btn btn-ghost text-sm font-normal">
             Log in
           </Link>
+          */}
         </div>
 
         <button
@@ -93,17 +99,18 @@ export default function Navbar() {
             <div className="flex flex-col gap-5">
               {SECTIONS.map((item) => (
                 <SectionLink
-                  key={item.hash}
-                  hash={item.hash}
+                  key={item.to}
+                  to={item.to}
                   onClick={close}
-                  className={`nav-link ${location.hash === item.hash ? 'is-active' : ''}`}
+                  className="nav-link"
                 >
                   {item.label}
                 </SectionLink>
               ))}
               <Link
                 to="/pricing"
-                onClick={() => { goToTutorPricing(); close() }}
+                state={{ scrollTo: 'tutor-plans' }}
+                onClick={close}
                 className={`nav-link ${location.pathname === '/pricing' ? 'is-active' : ''}`}
               >
                 Pricing
@@ -113,12 +120,20 @@ export default function Navbar() {
                 onClick={close}
                 className={`nav-link ${location.pathname === '/become-a-tutor' ? 'is-active' : ''}`}
               >
-                Become a Tutor
+                Tutor
               </Link>
+              <span
+                className="nav-link pointer-events-none select-none text-raven/40"
+                aria-disabled="true"
+              >
+                Students · coming soon
+              </span>
             </div>
             <div className="mt-auto flex flex-col gap-3">
-              <Link to="/signup" onClick={close} className="btn btn-violet w-full">Sign up</Link>
+              <Link to="/waitlist" onClick={close} className="btn btn-violet w-full">Become a tutor</Link>
+              {/* Temporary: login paused — waitlist only
               <Link to="/login" onClick={close} className="btn btn-outline w-full">Log in</Link>
+              */}
             </div>
           </div>
         </div>

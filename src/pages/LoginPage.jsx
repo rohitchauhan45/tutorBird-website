@@ -1,3 +1,4 @@
+// Temporary: login paused — use WaitlistPage (/waitlist) until auth returns
 import { Link } from 'react-router-dom'
 import Mascot from '../components/Mascot.jsx'
 

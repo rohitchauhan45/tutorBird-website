@@ -1,6 +1,5 @@
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight } from 'lucide-react'
 import { HeroVisual } from '../components/Visuals.jsx'
 
 const FILL_CLASS = 'hero-isolate-fill'
@@ -64,7 +63,7 @@ export default function Hero() {
       <div className="pointer-events-none absolute right-16 md:right-28 bottom-8 w-24 h-24 md:w-36 md:h-36 rounded-full bg-violet/[0.14]" aria-hidden="true" />
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-8 items-start relative z-10">
         <div className="reveal">
-          <p className="eyebrow mb-5">Find a tutor. Or become one.</p>
+          <p className="eyebrow mb-5">LAUNCHING SOON</p>
           <h1 className="logo-mark text-5xl md:text-7xl lg:text-[5.5rem] mb-4" aria-label="Raven">
             Raven<span>.</span>
           </h1>
@@ -77,11 +76,19 @@ export default function Hero() {
           <p className="text-lg md:text-xl text-raven/60 max-w-md leading-relaxed mb-9">
             Personalised tutoring for every stage of learning. HSC subjects, debating, and public speaking, all in one place.
           </p>
-          <div className="flex flex-wrap gap-3">
-            <Link to="/signup" className="btn btn-teal btn-lg">
-              Sign up <ArrowRight size={16} strokeWidth={1.7} aria-hidden="true" />
+          <div className="flex flex-wrap gap-3 items-center">
+            <Link to="/waitlist" className="btn btn-teal btn-lg">
+              Join as a tutor →
             </Link>
-            <Link to="/become-a-tutor" className="btn btn-outline btn-lg">Become a Tutor</Link>
+            <span
+              className="btn btn-outline btn-lg pointer-events-none select-none border-raven/15 text-raven/45 gap-2.5"
+              aria-disabled="true"
+            >
+              For students
+              <span className="inline-flex items-center rounded-full bg-violet/15 px-2.5 py-0.5 text-[0.65em] font-semibold uppercase tracking-wide text-violet">
+                Coming soon
+              </span>
+            </span>
           </div>
         </div>
         <div className="reveal">

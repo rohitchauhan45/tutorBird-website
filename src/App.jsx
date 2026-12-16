@@ -4,8 +4,11 @@ import Layout from './components/Layout.jsx'
 import HomePage from './pages/HomePage.jsx'
 import BecomeTutorPage from './pages/BecomeTutorPage.jsx'
 import PricingPage from './pages/PricingPage.jsx'
-import LoginPage from './pages/LoginPage.jsx'
-import SignupPage from './pages/SignupPage.jsx'
+// Temporary: login/signup paused — waitlist only for launch
+// import LoginPage from './pages/LoginPage.jsx'
+// import SignupPage from './pages/SignupPage.jsx'
+import WaitlistPage from './pages/WaitlistPage.jsx'
+import TermsPage from './pages/TermsPage.jsx'
 
 export default function App() {
   return (
@@ -14,13 +17,19 @@ export default function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<HomePage />} />
-          <Route path="/find-a-tutor" element={<Navigate to="/#find-a-tutor" replace />} />
-          <Route path="/how-it-works" element={<Navigate to="/#how-it-works" replace />} />
-          <Route path="/hsc-specialties" element={<Navigate to="/#hsc-specialties" replace />} />
+          <Route path="/find-a-tutor" element={<HomePage />} />
+          <Route path="/how-it-works" element={<HomePage />} />
+          <Route path="/hsc-specialties" element={<HomePage />} />
           <Route path="/become-a-tutor" element={<BecomeTutorPage />} />
           <Route path="/pricing" element={<PricingPage />} />
-          <Route path="/login" element={<LoginPage />} />
-          <Route path="/signup" element={<SignupPage />} />
+          <Route path="/waitlist" element={<WaitlistPage />} />
+          {/* Temporary: redirect auth routes to waitlist until login/signup return */}
+          {/* <Route path="/login" element={<LoginPage />} /> */}
+          {/* <Route path="/signup" element={<SignupPage />} /> */}
+          <Route path="/login" element={<Navigate to="/waitlist" replace />} />
+          <Route path="/signup" element={<Navigate to="/waitlist" replace />} />
+          <Route path="/terms-and-condition" element={<TermsPage />} />
+          <Route path="/terms" element={<Navigate to="/terms-and-condition" replace />} />
         </Route>
       </Routes>
     </BrowserRouter>

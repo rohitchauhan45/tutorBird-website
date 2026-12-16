@@ -65,7 +65,7 @@ export function HeroVisual() {
         <div className="space-y-2.5">
           {[
             { name: 'Amelia Hart', sub: 'Mathematics Advanced', meta: '4.9 · 1.2 km', color: 'violet', rate: '$70/hr' },
-            { name: 'Sophie Ellis', sub: 'Debating & Speaking', meta: '4.8 · Online', color: 'coral', rate: '$65/hr' },
+            { name: 'Sophie Ellis', sub: 'Debating & Speaking', meta: '4.6 · Online', color: 'coral', rate: '$65/hr' },
           ].map((t) => (
             <div key={t.name} className="rounded-xl bg-paper/80 border border-raven/[0.04] p-3 flex items-center gap-3">
               <FaceIcon size={40} name={t.name} color={t.color} />
@@ -423,15 +423,15 @@ function ToolBar({ vertical = false }) {
   )
 }
 
-function AiPracticeCard() {
+function SharedBoardCard() {
   return (
     <div className="card card-dark p-4 shadow-card">
       <p className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide text-sky mb-2">
-        <Sparkles size={12} strokeWidth={2} aria-hidden="true" /> RavenAI
+        <Highlighter size={12} strokeWidth={2} aria-hidden="true" /> Live board
       </p>
-      <p className="text-sm font-bold text-white mb-3 leading-snug">Unlimited classroom assistant.</p>
+      <p className="text-sm font-bold text-white mb-3 leading-snug">Tutor writes. Student follows.</p>
       <div className="grid grid-cols-2 gap-1.5">
-        {['Explain step', 'Hint', 'Example', 'Check'].map((tag) => (
+        {['Watch', 'Follow', 'Ask', 'Notes'].map((tag) => (
           <span key={tag} className="text-[10px] font-bold px-2 py-1.5 rounded-lg bg-white/10 text-white/85 text-center">
             {tag}
           </span>
@@ -491,9 +491,9 @@ export function ClassroomVisual() {
           <div className="hidden md:flex flex-col gap-2 p-2.5 bg-[#1a2028] border-l border-white/5">
             <div className="rounded-xl bg-violet/20 border border-violet/30 p-2.5">
               <p className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide text-sky mb-1.5">
-                <Sparkles size={11} /> RavenAI
+                <Highlighter size={11} /> Board
               </p>
-              <p className="text-[11px] text-white/75 leading-snug">Suggest a clearer mark for ∠ACB?</p>
+              <p className="text-[11px] text-white/75 leading-snug">Mark ∠ACB once C is on the circle.</p>
             </div>
             <div className="flex-1 rounded-xl bg-white/5 border border-white/10 p-2.5 min-h-[100px]">
               <p className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide text-white/50 mb-2">
@@ -533,7 +533,7 @@ export function ClassroomVisual() {
       </div>
 
       <div className="absolute left-0 bottom-0 z-20 w-[56%] max-w-[230px] float-card">
-        <AiPracticeCard />
+        <SharedBoardCard />
       </div>
       <div className="absolute right-0 sm:right-2 bottom-2 z-30 w-[52%] max-w-[210px] float-card float-card-delayed">
         <AutoInvoiceCard />
@@ -594,15 +594,9 @@ export function LiveLessonPreview() {
 export function WhiteboardVisual() {
   return (
     <div className="relative rounded-[1.35rem] overflow-hidden bg-white shadow-card border border-raven/10">
-      <div className="flex items-center justify-between px-4 py-2.5 border-b border-raven/10 bg-paper">
-        <div>
-          <p className="text-sm font-bold">Shared whiteboard</p>
-          <p className="text-[11px] text-raven/45">Live drawing · both can write</p>
-        </div>
-        <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wide text-violet bg-violet/10 px-2.5 py-1 rounded-full">
-          <Sparkles size={12} strokeWidth={2} aria-hidden="true" />
-          RavenAI
-        </span>
+      <div className="px-4 py-2.5 border-b border-raven/10 bg-paper">
+        <p className="text-sm font-bold">Shared whiteboard</p>
+        <p className="text-[11px] text-raven/45">Live drawing · tutor writes</p>
       </div>
       <div className="flex min-h-[340px]">
         <ToolBar vertical />
@@ -612,14 +606,14 @@ export function WhiteboardVisual() {
             <VideoTile name="Amelia Hart" role="Tutor" compact />
           </div>
           <div className="absolute left-5 bottom-5 max-w-[200px] rounded-xl bg-midnight/95 text-white p-2.5 shadow-card border border-white/10">
-            <p className="text-[10px] font-bold uppercase tracking-wide text-sky mb-1">RavenAI</p>
-            <p className="text-[11px] text-white/75 leading-snug">Want a step-by-step for the right angle?</p>
+            <p className="text-[10px] font-bold uppercase tracking-wide text-sky mb-1">Tutor tip</p>
+            <p className="text-[11px] text-white/75 leading-snug">Mark the right angle at C on the circle.</p>
           </div>
         </div>
       </div>
       <div className="flex items-center justify-between px-4 py-2 border-t border-raven/10 bg-white text-[11px] font-semibold text-raven/45">
         <span>Undo · Redo · Equation editor</span>
-        <span className="text-violet">RavenAI classroom assistant on</span>
+        <span className="text-violet">Tutor writing live</span>
       </div>
     </div>
   )

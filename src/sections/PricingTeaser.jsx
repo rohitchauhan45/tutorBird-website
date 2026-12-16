@@ -102,7 +102,7 @@ export default function PricingTeaser() {
             <p className="text-sm font-bold text-violet mb-2">Parents & students</p>
             <h3 className="text-3xl md:text-4xl mb-3">Premium</h3>
             <p className="text-4xl md:text-5xl font-extrabold tracking-tight">
-              <span className="text-lg md:text-xl font-semibold text-raven/45 mr-2">an additional</span>
+              <span className="text-lg md:text-xl font-semibold text-raven/45 mr-2">an additional </span>
               $24.95
               <span className="text-lg font-semibold text-raven/40">/mo</span>
             </p>

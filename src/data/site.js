@@ -90,7 +90,7 @@ export const SPECIALTIES = [
 export const HOW_IT_WORKS = [
   { num: '01', title: 'Find', copy: 'Discover tutors who match HSC subjects, debating, or public speaking.', icon: 'search' },
   { num: '02', title: 'Connect', copy: 'Message tutors directly and get a feel for the right fit.', icon: 'chat' },
-  { num: '03', title: 'Book', copy: 'Use the in built calendar to pick a time that works for your week.', icon: 'calendar' },
+  { num: '03', title: 'Book', copy: 'Use the built-in calendar to pick a time that works for your week.', icon: 'calendar' },
   { num: '04', title: 'Learn', copy: 'Meet online or in person with tools built for better lessons.', icon: 'learn' },
   { num: '05', title: 'Manage', copy: 'Invoices, reminders, and tutoring admin, all in one place.', icon: 'manage' },
 ]

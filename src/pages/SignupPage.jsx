@@ -1,3 +1,4 @@
+// Temporary: signup paused — use WaitlistPage (/waitlist) until auth returns
 import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import Mascot from '../components/Mascot.jsx'
