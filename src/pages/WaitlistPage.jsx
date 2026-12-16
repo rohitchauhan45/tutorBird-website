@@ -36,7 +36,7 @@ export default function WaitlistPage() {
             <form className="space-y-4" onSubmit={onSubmit}>
               <div>
                 <label htmlFor="wl-name" className="block text-sm font-semibold text-raven/50 mb-1.5">
-                  Full name
+                  Full name <span className="text-coral" aria-hidden="true">*</span>
                 </label>
                 <input
                   id="wl-name"
@@ -49,7 +49,7 @@ export default function WaitlistPage() {
               </div>
               <div>
                 <label htmlFor="wl-email" className="block text-sm font-semibold text-raven/50 mb-1.5">
-                  Email
+                  Email <span className="text-coral" aria-hidden="true">*</span>
                 </label>
                 <input
                   id="wl-email"
@@ -69,7 +69,6 @@ export default function WaitlistPage() {
                   id="wl-phone"
                   name="phone"
                   type="tel"
-                  required
                   className="field"
                   placeholder="04xx xxx xxx"
                   autoComplete="tel"
